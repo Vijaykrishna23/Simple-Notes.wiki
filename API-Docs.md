@@ -33,7 +33,6 @@ BODY :
 }
 ```
 
-```
 ***
 # Read Operation
 
