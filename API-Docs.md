@@ -11,7 +11,6 @@ All four operations are implemented in Simple-Notes
 
 **URL** : `POST localhost:<PORT>/api/add`
 
-BODY : 
 ```
 {
  "title" : "title", 
@@ -21,8 +20,7 @@ BODY :
 ## Response
 
 **HTTP Status Code** : `201`
-
-**BODY** :  
+ 
 ```
 {
     "_id": ObjectId,
@@ -44,7 +42,6 @@ BODY :
 
 **HTTP Status Code** : `200`
 
-**BODY** : 
 ```
 [ {
     "_id": ObjectId,
@@ -68,7 +65,6 @@ BODY :
 
 **HTTP Status Code** : `200`
 
-**BODY** :  
 ```
 {
     "_id": {_id},
