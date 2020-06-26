@@ -1,11 +1,4 @@
-Welcome to the Simple-Notes wiki!
-
-# What is in the Simple-Notes ?
-
-Simple-Notes is a project which can perform CRUD operations 
-All four operations are implemented in Simple-Notes
-
-# Create Operation
+# Add a New Note
 
 ## Request
 
@@ -32,7 +25,7 @@ All four operations are implemented in Simple-Notes
 ```
 
 ***
-# Read Operation
+# Retrieve All Notes
 
 ## Request
 
@@ -57,6 +50,9 @@ All four operations are implemented in Simple-Notes
     "__v": 0
 } , ... ]
 ```
+***
+# Retrieve One Note with ID
+
 ## Request
 
 **URL** : `POST localhost:<PORT>/api/get/{_id}`
@@ -76,6 +72,36 @@ All four operations are implemented in Simple-Notes
 ```
 ***
 
+# Edit a particular Note with ID
+
+## Request
+
+**URL** : `POST localhost:<PORT>/api/edit/{_id}`
+
+## Response
+
+**HTTP Status Code** : `200`
+
+```
+{
+    "_id": {_id},
+    "title": "title",
+    "description": "description",
+    "modified": Date,
+    "__v": 0
+}
+```
+***
+
+# Delete a Note with ID
+
+## Request
+
+**URL** : `POST localhost:<PORT>/api/delete/{_id}`
+
+## Response
+
+**HTTP Status Code** : `204`
 
 
 
